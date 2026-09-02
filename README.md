@@ -13,7 +13,7 @@
 
 - 📝 I regularly write articles on [http://sajuahmed.epizy.com](http://sajuahmed.epizy.com)
 
-- 📫 How to reach me **https://www.facebook.com/riyadh.ahmed.294**
+- 📫 How to reach me **Connect with me**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
