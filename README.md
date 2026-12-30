@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://twitter.com/riyadha05140544" target="blank"><img src="https://img.shields.io/twitter/follow/riyadha05140544?logo=twitter&style=for-the-badge" alt="riyadha05140544" /></a> </p>
 
-- 🌱 I’m currently learning **Developments**
+- 🌱 I’m currently learning **Cybersecurity, Deep Learning, and IoT Edge Network Security**
 
-- 🤝 I’m looking for help with **Backend development**
+- 🤝 I’m looking for help with **Backend Development, AI-driven Intrusion Detection Systems, and Open-Source Cybersecurity Projects**
 
 - 👨‍💻 All of my projects are available at http://sajuahmed.epizy.com  & https://profiles.wordpress.org/saju4wordpress/#content-plugins
 
